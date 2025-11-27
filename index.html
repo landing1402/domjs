@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+     integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==
+     " crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>DOMJAVASCRIPT</title>
+</head>
+<body>
+ <!-- header -->
+  <header>
+    <!-- nav -->
+     <div class="nav container">
+        <!-- logo -->
+         <a href="#" class="logo">Ecommerce</a>
+        <div class="cart-icon" id="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-thin fa-trash-arrow-up"></i>
+            <span id="cart-count">0</span>
+        </div>
+        
+</header>
+
+   <!-- <div class="products-container"> -->
+<div id="card1">
+    <img src="images/air jordan.jpeg" alt="air jordan"> 
+    <h1>Air jordan 1</h1>
+    <!-- <h2>unclassique</h2> -->
+    <div id="quantityControls">
+      <button id="plusButton">+</button>
+    <p id="quantity"> <span id="quantityValue">1</span></p>
+      <button id="minusButton">-</button>
+    </div>
+    <button id="deleteButton">delete</button>
+    <div>
+  <button id="totalButton">Prix=15000fcfa</button>
+</div>
+
+</div>
+<!-- products -->
+    <div id="card2">
+    <!-- <div class="product-container"> -->
+      <img src="images/montre.webp" alt="" class="product-image">
+      <h2 >Accessoirs électronique</h2>  
+      <div class="product-info">
+<div id="quantityControls">
+      <button id="plusButton">+</button>
+    <p id="quantity"> <span id="quantityValue">1</span></p>
+      <button id="minusButton">-</button>
+    </div>
+    <button id="deleteButton">delete</button> 
+      </div>  
+      <button id="totalButton">Prix=10000fcfa</button>
+      </div>
+
+       <div id="card3">
+    <!-- <div class="product-container"> -->
+      <img src="images/Montre1.webp" alt="" class="product-image">
+      <h3>Accessoirs électronique</h3>  
+      <div class="product-info">
+<div id="quantityControls">
+      <button id="plusButton">+</button>
+    <p id="quantity"> <span id="quantityValue">1</span></p>
+      <button id="minusButton">-</button>
+    </div>
+    <button id="deleteButton">delete</button>   
+      </div>  
+      <button id="totalButton">Prix=10000fcfa</button>
+      </div>
+      </div>  
+
+    <script src="/script.js"></script>
+</body>
+</html>

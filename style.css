@@ -1,0 +1,267 @@
+
+*{
+    font-family: "Popping", serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scroll-padding-top: 2rem;    
+} 
+
+
+    /* body{
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f0f0f0;
+        display: flex;
+        font-family: Arial, sans-serif;
+    }          */
+
+    
+#card1{
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#card2{
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#card3{
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+/* 
+img{
+width: 100%;
+ border-radius: 8px 8px 0 0;
+} */
+
+
+
+#card1 img {
+    width: 100%;
+    border-radius: 8px 8px 0 0;
+}
+
+#card2 img {
+    width: 100%;
+    border-radius: 8px 8px 0 0;
+}
+
+#card3 img {
+    width: 100%;
+    border-radius: 8px 8px 0 0;
+}
+
+#card1 h1{
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+
+#card1 h2{
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+#card2 h3{
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+
+
+#card1 h1 {
+    font-size: 18px;
+    color: #666;
+    margin: 10px 0;
+}
+
+#card2 h2 {
+    font-size: 18px;
+    color: #666;
+    margin: 10px 0;
+}
+
+#card3 h3 {
+    font-size: 18px;
+    color: #666;
+    margin: 10px 0;
+}
+
+
+
+#card1 h1,#deleteButton, #plusButton, #minusButton, #totalButton {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 5px;
+}
+
+  #deleteButton, #plusButton, #minusButton,  #totalButton {
+    background-color: #e04444;
+}
+
+ #quantity, #prince {
+    font-size: 18px;
+    margin: 10px;
+}
+
+ #quantityControls, #prince {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#quantityValue, #priceValue {
+margin: 0 10px;
+}
+
+
+
+#card2 h2,#deleteButton, #plusButton, #minusButton, #totalButton {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 5px;
+}
+
+  #deleteButton, #plusButton, #minusButton,  #totalButton {
+    background-color: #e04444;
+}
+
+ #quantity, #prince {
+    font-size: 18px;
+    margin: 10px;
+}
+
+ #quantityControls, #prince {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#quantityValue, #priceValue {
+margin: 0 10px;
+}
+
+
+
+#card3 h3,#deleteButton, #plusButton, #minusButton, #totalButton {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 5px;
+}
+
+  #deleteButton, #plusButton, #minusButton,  #totalButton {
+    background-color: #e04444;
+}
+
+ #quantity, #prince {
+    font-size: 18px;
+    margin: 10px;
+}
+
+ #quantityControls, #prince {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#quantityValue, #priceValue {
+margin: 0 10px;
+}
+
+
+
+/* container */
+.container{
+    max-width: 1070px;
+    width: 100%;
+    margin: auto;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    box-shadow: 01px 4px rgba(0,0,0,0.1);
+    z-index: 200;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: 600;
+    background: linear-gradient(to right, #e2aef4, #705eb4)
+    '-webkit-background-clip:text'
+    '-webkit-text-fill-color:tansparent';
+    background-clip:text;
+}
+
+.cart-icon{
+    position: relative;
+    cursor: pointer;
+}
+
+.cart-icon i{
+    font-size: 24px;
+}
+
+.cart-icon span{
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #705eb4;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 4px;
+    border-radius: 50%;
+}
+
+.products{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, auto));
+    gap:1.5rem;
+    padding: 2rem,0;
+} 
